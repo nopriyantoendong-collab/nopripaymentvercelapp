@@ -1,0 +1,2 @@
+# nopripaymentvercelapp
+🚀 Deployed via Bot
